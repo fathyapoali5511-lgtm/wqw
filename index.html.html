@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fathy Bakhet Mohamed | منصة اختبارات التركيبات الكهربية</title>
+    <link rel="shortcut icon" href="./شعار_المحافظة-removebg-preview.png" type="image/x-icon">
+
+    <style>
+        /* ========================================================================= */
+        /*               [1] تنسيقات الصفحة الرئيسية (style.css المدمج)              */
+        /* ========================================================================= */
+        :root {
+            --primare-color: #033b4a;
+            --secondary-color: #20c997;
+            --gray: #4a4a4d;
+            --bg-primary: #ecf0f3;
+        }
+
+        .exam-btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: #046307;
+            color: #FFD700;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .exam-btn:hover {
+            opacity: 0.9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        h1, h2 {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* scroll-up */
+        .scroll-up {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            font-size: 18px;
+            color: #fff;
+            background-color: var(--secondary-color);
+            padding: 5px 12px;
+            border-radius: 5px;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+            z-index: 999;
+        }
+
+        /* utility Classes */
+        .text-primary {
+            color: var(--secondary-color);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 2rem;
+        }
+
+        .btn-primary {
+            background-color: var(--secondary-color);
+            color: #fff;
+            padding: 8px 20px;
+            font-size: 14px;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .btn-primary:hover {
+            background-color: #15a076;
+        }
+
+        /* header start */
+        #main-portfolio-wrapper header {
+            background-color: var(--bg-primary);
+            min-height: 100vh;
+        }
+
+        #main-portfolio-wrapper header .navbar {
+            border-bottom: 1px solid #ccc;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 100;
+            background-color: #20c997;
+        }
+
+        #main-portfolio-wrapper header .navbar nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1100px;
+            margin: auto;
+            padding: 1.2rem 2rem;
+            flex-wrap: wrap;
+        }
+
+        #main-portfolio-wrapper header .navbar nav ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        #main-portfolio-wrapper header .navbar nav ul a {
+            margin: 0 12px;
+            color: var(--primare-color);
+            font-weight: 600;
+            border-radius: 15px;
+            padding: 5px 10px;
+            transition: 0.3s;
+        }
+
+        #main-portfolio-wrapper header .navbar nav ul a:hover {
+            background-color: #8cecd0;
+        }
+
+        #home #logo {
+            color: var(--primare-color);
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        #main-portfolio-wrapper header .header-contect {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            align-items: center;
+            max-width: 1100px;
+            margin: auto;
+            padding: 8rem 3rem 3rem;
+            min-height: 100vh;
+            background-color: var(--bg-primary);
+            border-radius: 0 0 50px 50px;
+            gap: 2rem;
+        }
+
+        #home .header-contect p span {
+            font-weight: 700;
+            font-size: 25px;
+        }
+
+        #home .header-contect h1 {
+            font-size: 40px;
+            color: var(--primare-color);
+            text-shadow: 3px 3px 3px rgba(0, 0, 0, 0.2);
+            margin-top: 10px;
+        }
+
+        #home .header-contect .title {
+            font-size: 16px;
+            color: var(--primare-color);
+            margin: 10px 0;
+            font-weight: 500;
+        }
+
+        #home .header-contect .social {
+            margin: 1rem 0 2rem;
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            animation: animation1 1s ease-out;
+        }
+
+        #home .header-contect .social a {
+            color: var(--primare-color);
+            font-weight: 600;
+            padding: 6px 12px;
+            background: #fff;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        #home .header-contect .social a:hover {
+            background: var(--secondary-color);
+            color: #fff;
+        }
+
+        #main-portfolio-wrapper header .header-contect img {
+            max-width: 320px;
+            width: 100%;
+            border-radius: 20px;
+            animation: animation1 2s ease-out;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        @keyframes animation1 {
+            0% { transform: translateX(100px); opacity: 0; }
+            100% { transform: translateX(0); opacity: 1; }
+        }
+
+        /* about, services, portfolio */
+        #about, #services, #portfolio {
+            padding: 6rem 0;
+        }
+
+        #about h2, #services h2, #portfolio h2, #contact h2 {
+            text-align: center;
+            font-size: 38px;
+            color: var(--primare-color);
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        #about hr, #services hr, #portfolio hr {
+            width: 100px;
+            height: 3px;
+            background-color: var(--secondary-color);
+            border: none;
+            margin: 5px auto 0;
+        }
+
+        #about .about-contect {
+            margin-top: 4rem;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            column-gap: 3rem;
+        }
+
+        #about .about-contect .col-1 h3 {
+            font-size: 28px;
+            color: var(--primare-color);
+            margin-bottom: 20px;
+        }
+
+        #about .about-contect .col-1 p {
+            color: var(--gray);
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        #about .about-contect .col-2 p {
+            color: var(--gray);
+            margin-bottom: 20px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        /* skills start */
+        #skills {
+            background-color: var(--primare-color);
+            padding: 6rem 0;
+        }
+
+        #skills h2, #portfolio h2 {
+            color: #fff;
+            text-align: center;
+            font-size: 38px;
+            font-weight: 600;
+        }
+
+        #skills hr {
+            width: 100px;
+            height: 3px;
+            background-color: var(--secondary-color);
+            border: none;
+            margin: 5px auto 0;
+        }
+
+        #skills .row img {
+            max-width: 40px;
+            margin-bottom: 8px;
+        }
+
+        #skills .skills-content {
+            margin-top: 2rem;
+            background-color: #0f272d;
+            border-radius: 10px;
+            padding: 1rem;
+        }
+
+        #skills .skills-content .row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            align-items: center;
+            text-align: center;
+        }
+
+        #skills .skills-content .row .item {
+            color: #fff;
+            background-color: #000;
+            margin: 15px;
+            padding: 1.2rem;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        #skills .skills-content .row .item:hover {
+            box-shadow: 0 5px 15px rgba(32, 201, 151, 0.3);
+            transform: translateY(-3px);
+        }
+
+        /* services start */
+        #services, #contact {
+            background: #f4fbf9;
+        }
+
+        #services .heading {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #services .heading img {
+            width: 55px;
+            margin-right: 10px;
+        }
+
+        #services .row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            margin-top: 4rem;
+            text-align: center;
+            column-gap: 2rem;
+            row-gap: 3rem;
+        }
+
+        #services .row .item {
+            background-color: #fff;
+            padding: 30px 15px;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        #services .row .item img {
+            max-width: 80px;
+            margin-bottom: 10px;
+        }
+
+        #services .row .item:hover {
+            transform: scale(1.04);
+        }
+
+        #services .row .item h3 {
+            margin: 15px 0;
+            color: var(--primare-color);
+        }
+
+        #services .row .item p {
+            font-size: 14px;
+            color: var(--gray);
+        }
+
+        /* portfolio start */
+        #portfolio {
+            background-color: var(--primare-color);
+        }
+
+        #portfolio .row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            justify-content: center;
+            align-items: stretch;
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        #portfolio .row .item {
+            background-color: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        #portfolio .row .item:hover {
+            transform: scale(1.03);
+        }
+
+        #portfolio .row .item .item-content {
+            padding: 20px 15px 25px;
+        }
+
+        #portfolio .row .item .item-content h3 {
+            font-size: 20px;
+            color: var(--primare-color);
+            margin-bottom: 10px;
+        }
+
+        #portfolio .row .item .item-content a {
+            font-size: 14px;
+            color: var(--secondary-color);
+            font-weight: 700;
+        }
+
+        #portfolio .row .item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-bottom: 2px solid #ccc;
+        }
+
+        /* contact start */
+        #contact {
+            padding: 4rem 0;
+        }
+
+        #contact .row {
+            margin-top: 4rem;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            column-gap: 2rem;
+            align-items: center;
+            background: #fff;
+            box-shadow: 3px 3px 20px rgba(0, 0, 0, 0.1);
+            padding: 2rem 3rem;
+            border-radius: 10px;
+        }
+
+        #contact .row img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+
+        #contact .row input, #contact .row textarea {
+            display: block;
+            width: 100%;
+            margin: 15px 0;
+            padding: 12px;
+            background-color: #f4fbf9;
+            border: 1px solid #bbb;
+            border-radius: 5px;
+            outline: none;
+        }
+
+        /* Footer start */
+        #footer {
+            background-color: #222;
+            color: #fff;
+            padding: 1.5rem 0;
+            text-align: center;
+        }
+
+        /* استجابة الشاشات الصغيرة للموقع الرئيسي */
+        @media (max-width: 768px) {
+            #main-portfolio-wrapper header .header-contect,
+            #about .about-contect,
+            #contact .row {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            #skills .skills-content .row {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            #services .row,
+            #portfolio .row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ========================================================================= */
+        /*             [2] تنسيقات منصة الاختبارات (معزولة لمنع التداخل)            */
+        /* ========================================================================= */
+        #exam-platform-wrapper {
+            --emerald-dark: #064e3b;
+            --emerald-main: #047857;
+            --emerald-light: #ecfdf5;
+            --gold-main: #d97706;
+            --gold-light: #fbbf24;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+            direction: rtl;
+            text-align: right;
+            background-color: var(--bg-light);
+            color: #1f2937;
+            line-height: 1.7;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: none;
+        }
+        #exam-platform-wrapper * {
+            box-sizing: border-box;
+        }
+        #exam-platform-wrapper .exam-header {
+            background: linear-gradient(135deg, var(--emerald-dark), var(--emerald-main));
+            color: var(--white);
+            padding: 14px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.18);
+            border-bottom: 3px solid var(--gold-light);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        #exam-platform-wrapper .profile-box { display: flex; align-items: center; gap: 15px; }
+        #exam-platform-wrapper .header-avatar {
+            width: 60px; height: 60px; border-radius: 50%; object-fit: cover;
+            border: 3px solid var(--gold-light); background-color: var(--emerald-dark);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+        #exam-platform-wrapper .profile-info h1 { font-size: 1.15rem; color: var(--gold-light); margin: 0; font-weight: 800; }
+        #exam-platform-wrapper .profile-info p { font-size: 0.88rem; color: #e2e8f0; margin: 0; }
+        #exam-platform-wrapper .header-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+        #exam-platform-wrapper .grade-badge {
+            background: var(--gold-light); color: var(--emerald-dark); padding: 6px 16px;
+            border-radius: 20px; font-weight: 800; font-size: 0.9rem;
+        }
+        #exam-platform-wrapper .nav-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+        #exam-platform-wrapper .nav-btns button {
+            background: rgba(255, 255, 255, 0.15); color: var(--white); border: 1px solid var(--gold-light);
+            padding: 7px 14px; border-radius: 8px; font-weight: 700; font-size: 0.88rem; cursor: pointer; transition: 0.3s;
+        }
+        #exam-platform-wrapper .nav-btns button.active, #exam-platform-wrapper .nav-btns button:hover {
+            background: var(--gold-light); color: #000;
+        }
+        #exam-platform-wrapper .btn-back-home {
+            background: #ffffff !important; color: var(--emerald-dark) !important;
+            border: 2px solid var(--gold-light) !important; font-weight: 800 !important;
+        }
+        #exam-platform-wrapper .models-bar {
+            display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;
+            margin: 25px auto 10px; max-width: 920px; padding: 0 15px;
+        }
+        #exam-platform-wrapper .model-btn {
+            background: var(--white); color: var(--emerald-dark); border: 2px solid var(--emerald-main);
+            padding: 8px 18px; border-radius: 25px; font-weight: 700; cursor: pointer; transition: 0.25s; font-size: 0.92rem;
+        }
+        #exam-platform-wrapper .model-btn.active, #exam-platform-wrapper .model-btn:hover {
+            background: var(--emerald-main); color: var(--white); border-color: var(--gold-main);
+            box-shadow: 0 4px 10px rgba(4, 120, 87, 0.25);
+        }
+        #exam-platform-wrapper .exam-container { max-width: 900px; margin: 20px auto; padding: 0 15px; }
+        #exam-platform-wrapper .card {
+            background: var(--white); border-radius: 14px; padding: 25px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06); border-top: 5px solid var(--emerald-main); margin-bottom: 25px;
+        }
+        #exam-platform-wrapper .form-group { margin-bottom: 15px; }
+        #exam-platform-wrapper label { display: block; font-weight: 700; margin-bottom: 6px; color: var(--emerald-dark); }
+        #exam-platform-wrapper input[type="text"], #exam-platform-wrapper select {
+            width: 100%; padding: 11px 14px; border: 1.5px solid #cbd5e1; border-radius: 8px; font-size: 1rem;
+        }
+        #exam-platform-wrapper .exam-btn-primary {
+            background: linear-gradient(135deg, var(--emerald-main), var(--emerald-dark));
+            color: var(--white); border: 2px solid var(--gold-light); padding: 12px 25px;
+            border-radius: 8px; font-size: 1.05rem; font-weight: 700; cursor: pointer; width: 100%; transition: 0.2s;
+        }
+        #exam-platform-wrapper .question-block { margin-bottom: 22px; padding-bottom: 18px; border-bottom: 1.5px dashed #cbd5e1; }
+        #exam-platform-wrapper .question-title { font-size: 1.08rem; color: var(--emerald-dark); margin-bottom: 12px; font-weight: 700; }
+        #exam-platform-wrapper .option-label {
+            display: flex; align-items: center; background: #f8fafc; border: 2px solid #e2e8f0;
+            padding: 11px 15px; border-radius: 8px; margin-bottom: 9px; cursor: pointer; transition: 0.2s;
+        }
+        #exam-platform-wrapper .option-label:hover { border-color: var(--emerald-main); background: var(--emerald-light); }
+        #exam-platform-wrapper .option-label input { margin-left: 12px; transform: scale(1.2); accent-color: var(--emerald-main); }
+        #exam-platform-wrapper .result-box {
+            text-align: center; padding: 30px; background: var(--emerald-light);
+            border: 2px solid var(--emerald-main); border-radius: 12px; display: none;
+        }
+        #exam-platform-wrapper .correct { background-color: #dcfce7 !important; border-color: #16a34a !important; color: #14532d; font-weight: 700; }
+        #exam-platform-wrapper .wrong { background-color: #fee2e2 !important; border-color: #dc2626 !important; color: #7f1d1d; }
+        #exam-platform-wrapper .action-btns { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 15px; }
+        #exam-platform-wrapper .btn-wa {
+            background-color: #25D366; color: #fff; border: none; padding: 11px 25px;
+            border-radius: 8px; font-weight: 700; font-size: 1rem; cursor: pointer; text-decoration: none; display: inline-block;
+        }
+        #exam-platform-wrapper .admin-q-item {
+            display: flex; justify-content: space-between; align-items: center; padding: 10px; border-bottom: 1px solid #e2e8f0; gap: 10px;
+        }
+        #exam-platform-wrapper .btn-del { background: #dc2626; color: white; border: none; padding: 5px 12px; border-radius: 5px; cursor: pointer; font-weight: 700; }
+        #exam-platform-wrapper .exam-footer {
+            background-color: var(--emerald-dark); color: var(--white); text-align: center;
+            padding: 25px 5%; margin-top: 50px; border-top: 3px solid var(--gold-light);
+        }
+        #exam-platform-wrapper .whatsapp-badge {
+            display: inline-block; margin-top: 10px; background-color: #25D366; color: #fff;
+            padding: 6px 20px; border-radius: 20px; text-decoration: none; font-weight: 700; font-size: 0.9rem;
+        }
+        .hidden { display: none !important; }
+    </style>
+</head>
+
+<body>
+
+    <!-- ========================================================================= -->
+    <!--                       القسم الأول: الموقع الرئيسي (Portfolio)               -->
+    <!-- ========================================================================= -->
+    <div id="main-portfolio-wrapper">
+        <header id="home">
+            <div class="navbar">
+                <nav>
+                    <a href="#home" id="logo">fathy bakhet mohamed</a>
+                    <ul>
+                        <li><a href="#home">home</a></li>
+                        <li><a href="#about">about</a></li>
+                        <li><a href="#services">services</a></li>
+                        <li><a href="#portfolio">portfolio</a></li>
+                        <li><a href="#contact">contact</a></li>
+                        <li><a href="javascript:void(0)" onclick="openExamPlatform()" style="background-color: #033b4a; color: #fbbf24; font-weight: bold;">منصة الاختبارات</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="header-contect">
+                <div class="contect-text">
+                    <p><span class="text-primary"> HI There, I'm </span></p>
+                    <h1>Fathy Bakhet Mohamed</h1>
+                    <p class="title"> frontend web developer </p>
+                    <div class="social">
+                        <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+                        <a href="https://web.telegram.org/k/#7849582671" target="_blank">Telegram</a>
+                        <a href="https://github.com/" target="_blank">GitHub</a>
+                        <a href="https://www.youtube.com/" target="_blank">YouTube</a>
+                    </div>
+                    <a href="#about" class="btn-primary"> About Me ↓</a>
+                    <a href="javascript:void(0)" onclick="openExamPlatform()" class="exam-btn" style="margin-left: 10px; padding: 8px 20px; font-size: 14px;">منصة الاختبارات ✎</a>
+                    <br><br>
+                    <audio controls muted loop src="./السند أبويا.mp3" type="audio/mp3"></audio>
+                </div>
+
+                <img src="./IMG_٢٠٢٦٠٢٢٧_١٣٣٧٢٩.png" alt="fathy">
+            </div>
+        </header>
+
+        <main>
+            <section id="about">
+                <div class="container">
+                    <h2> <img src="./2824436_triangle_ruler_school_stationary.png" width="40" alt="About Me">
+                        <span class="text-primary">About</span> Me
+                    </h2>
+                    <hr>
+                    <div class="about-contect">
+                        <div class="col-1">
+                            <h3> I'm <span class="text-primary"> Fathy Bakhet Mohamed , </span> a web developer</h3>
+                            <p><b>معلم أول أ كهرباء والكترونيات علمي مدرسة جهينة الثانوية الصناعية العسكرية بنين ومبرمج مواقع تعليمية</b></p>
+                            <p><b>حاصل علي درجة البكالوريوس في العلوم الهندسة والتربية جامعة المنوفية عام 2004 م بتقدير جيد جدا</b></p>
+                        </div>
+                        <div class="col-2">
+                            <p><b>Age:</b> 1/10/1982</p>
+                            <p><b>Email:</b> fathyapoali5511@gmail.com </p>
+                            <p><b>place:</b> ش الجهاد - مركز طهطا - محافظة سوهاج - مصر </p>
+                            <p><b>Tel:</b> <b>01092518174 : 01153171759</b> </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="skills">
+                <div class="container">
+                    <h2>skills &amp; <span class="text-primary">Abilities</span></h2>
+                    <hr>
+                    <div class="skills-content">
+                        <div class="row">
+                            <div class="item"><img src="./IMG-20230416-WA0001.jpg" alt="html"><p> html</p></div>
+                            <div class="item"><img src="./ولى الامر.jpg" alt="css"><p> css</p></div>
+                            <div class="item"><img src="./شعار_المحافظة-removebg-preview.png" alt="javascript"><p> javascript</p></div>
+                            <div class="item"><img src="./3099382_man_student_icon.png" alt="python"><p> python</p></div>
+                            <div class="item"><img src="./1670632225898.jpg" alt="github"><p> github</p></div>
+                            <div class="item"><img src="./1.png" alt="wordpres" width="50px"><p> wordpres</p></div>
+                            <div class="item"><p> programming</p></div>
+                            <div class="item"><img src="./الساعة.jpg" alt="c++"><p> c++</p></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="services">
+                <div class="container">
+                    <div class="heading">
+                        <img src="./FB_IMG_1681385861336.jpg" alt="services">
+                        <h2>My<span class="text-primary">Services</span></h2>
+                    </div>
+                    <hr>
+                    <div class="row">
+                        <div class="item"><img src="./التخصص.jpg" alt="web development"><h3>Web development</h3><p>I can create web pages using HTML,CSS and javascript </p></div>
+                        <div class="item"><img src="./شعار_المحافظة-removebg-preview.png" alt="web development"><h3>Web development</h3><p>I can create web pages using HTML,CSS and javascript </p></div>
+                        <div class="item"><img src="./هعهععععععععععععع.jpg" alt="web development"><h3>Web development</h3><p>I can create web pages using HTML,CSS and javascript </p></div>
+                        <div class="item"><img src="./الساعة.jpg" alt="web development"><h3>Web development</h3><p>I can create web pages using HTML,CSS and javascript </p></div>
+                        <div class="item"><img src="./3099382_man_student_icon.png" alt="web development"><h3>Web development</h3><p>I can create web pages using HTML,CSS and javascript </p></div>
+                        <div class="item"><img src="./FB_IMG_1718534316232.jpg" alt="web development"><h3>Web development</h3><p>I can create web pages using HTML,CSS and javascript </p></div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="portfolio">
+                <div class="container">
+                    <h2>my <span class="text-primary">portfolio</span></h2>
+                    <hr>
+                    <div class="row">
+                        <!-- 1. منصة اختبارات التركيبات الكهربية -->
+                        <div class="item">
+                            <img src="./التخصص.jpg" alt="منصة اختبارات التركيبات الكهربية">
+                            <div class="item-content">
+                                <h3>منصة اختبارات التركيبات الكهربية</h3>
+                                <a href="javascript:void(0)" onclick="openExamPlatform()">دخول المنصة ←</a>
+                            </div>
+                        </div>
+                        <!-- 2. food lover resturant -->
+                        <div class="item">
+                            <img src="./2824450_school_square_cap_academic_graduation.png" alt="food lover">
+                            <div class="item-content">
+                                <h3>food lover resturant</h3>
+                                <a href="https://web.telegram.org/k/#7849582671" target="_blank">visit website</a>
+                            </div>
+                        </div>
+                        <!-- 3. FYLO Landing page -->
+                        <div class="item">
+                            <img src="./IMG-20251222-WA0006.jpg" alt="FYLO">
+                            <div class="item-content">
+                                <h3>FYLO Landing page</h3>
+                                <a href="https://web.telegram.org/k/#7849582671" target="_blank">visit website</a>
+                            </div>
+                        </div>
+                        <!-- 4. PEPSI Landing page -->
+                        <div class="item">
+                            <img src="./IMG-20230416-WA0001.jpg" alt="PEPSI">
+                            <div class="item-content">
+                                <h3>PEPSI Landing page</h3>
+                                <a href="https://web.telegram.org/k/#7849582671" target="_blank">visit website</a>
+                            </div>
+                        </div>
+                        <!-- 5. FUSE Company -->
+                        <div class="item">
+                            <img src="./IMG-20230416-WA0001.jpg" alt="FUSE Company">
+                            <div class="item-content">
+                                <h3>FUSE Company</h3>
+                                <a href="https://web.telegram.org/k/#7849582671" target="_blank">visit website</a>
+                            </div>
+                        </div>
+                        <!-- 6. Sunny Side Landing page -->
+                        <div class="item">
+                            <img src="./FB_IMG_1767602518074.jpg" alt="Sunny Side">
+                            <div class="item-content">
+                                <h3>Sunny Side Landing page</h3>
+                                <a href="https://web.telegram.org/k/#7849582671" target="_blank">visit website</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact">
+                <div class="container">
+                    <h2>Get In <span class="text-primary">Touch</span></h2>
+                    <div class="row">
+                        <img src="./IMG_٢٠٢٦٠٢٢٧_١٣٣٧٢٩.png" alt="Get In Touch">
+                        <form action="https://formsubmit.co/fathyapoali5511@gmail.com" method="POST">
+                            <input type="text" name="Name" id="Name" placeholder="Name" required>
+                            <input type="email" name="Email" id="Email" placeholder="Email" required>
+                            <textarea name="Message" id="Message" cols="30" rows="10" placeholder="Message"></textarea>
+                            <button type="submit" class="btn-primary">Submit</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer id="footer">
+            <p>&copy; 2026 I All rights reserved</p>
+            <a href="#home" class="scroll-up">↑</a>
+        </footer>
+    </div>
+
+
+    <!-- ========================================================================= -->
+    <!--                    القسم الثاني: منصة اختبارات التركيبات الكهربية          -->
+    <!-- ========================================================================= -->
+    <div id="exam-platform-wrapper">
+        <div class="exam-header">
+            <div class="profile-box">
+                <img src="./IMG_٢٠٢٦٠٢٢٧_١٣٣٧٢٩.png" alt="المهندس فتحي بخيت محمد" class="header-avatar">
+                <div class="profile-info">
+                    <h1>المهندس / فتحي بخيت محمد هريدي</h1>
+                    <p>معلم أول (أ) كهرباء علمي — قسم فني تركيبات كهربية | مدرسة جهينة الثانوية الصناعية بنين</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <span class="grade-badge">الصف الأول فني تركيبات كهربية</span>
+                <div class="nav-btns">
+                    <button id="btn-student" class="active" onclick="switchTab('student')">واجهة الطالب</button>
+                    <button id="btn-admin" onclick="switchTab('admin')">إدارة الأسئلة</button>
+                    <button class="btn-back-home" onclick="closeExamPlatform()">العودة للموقع الرئيسي ↩</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="models-bar" id="models-bar">
+            <button class="model-btn active" onclick="selectModel(0)">النموذج 1 (الأساسيات)</button>
+            <button class="model-btn" onclick="selectModel(1)">النموذج 2 (العدد والقياس)</button>
+            <button class="model-btn" onclick="selectModel(2)">النموذج 3 (التمديدات)</button>
+            <button class="model-btn" onclick="selectModel(3)">النموذج 4 (الإنارة)</button>
+            <button class="model-btn" onclick="selectModel(4)">النموذج 5 (الحماية)</button>
+        </div>
+
+        <div class="exam-container">
+            <div id="student-section">
+                <div class="card">
+                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+                        <h2 id="current-model-title" style="color: var(--emerald-dark); font-size: 1.25rem; margin: 0;">النموذج الأول: أساسيات الكهرباء وقانون أوم</h2>
+                        <span id="timer" style="background: #fef3c7; color: #92400e; border: 1.5px solid var(--gold-main); padding: 5px 16px; border-radius: 20px; font-weight: 700;">الوقت المتبقي: 30:00</span>
+                    </div>
+
+                    <div class="form-group" style="margin-top: 18px;">
+                        <label>اسم الطالب ثلاثياً (إجباري لتسجيل الدرجة):</label>
+                        <input type="text" id="student-name" placeholder="اكتب اسمك ثلاثياً هنا قبل البدء...">
+                    </div>
+
+                    <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 20px 0;">
+                    <div id="quiz-container"></div>
+                    <button id="submit-btn" class="exam-btn-primary" onclick="submitQuiz()" style="margin-top: 15px;">إنهاء الاختبار وتسليم الدرجة</button>
+                </div>
+
+                <div id="result-box" class="card result-box">
+                    <h2 id="score-title" style="color: var(--emerald-dark); margin-bottom: 8px;"></h2>
+                    <p id="score-details" style="font-size: 1.35rem; font-weight: 800; color: #1f2937; margin-bottom: 10px;"></p>
+                    <p id="sync-status" style="font-size: 0.95rem; font-weight: 700; color: var(--emerald-main); margin-bottom: 15px;">جاري تسجيل نتيجتك في كشف درجات المعلم...</p>
+                    <div class="action-btns">
+                        <a id="wa-share-btn" href="#" target="_blank" class="btn-wa">إرسال النتيجة للمعلم عبر واتساب</a>
+                        <button class="exam-btn-primary" onclick="resetCurrentModel()" style="width: auto; background: var(--gold-light); color: #000; padding: 10px 28px;">إعادة هذا النموذج</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="admin-section" class="hidden">
+                <div class="card">
+                    <h2 style="color: var(--emerald-dark); margin-bottom: 15px;">إضافة سؤال جديد (الصف الأول فني تركيبات كهربية)</h2>
+                    <div class="form-group">
+                        <label>اختر النموذج:</label>
+                        <select id="admin-model-select" onchange="renderAdminList()">
+                            <option value="0">النموذج الأول (الأساسيات)</option>
+                            <option value="1">النموذج الثاني (العدد والقياس)</option>
+                            <option value="2">النموذج الثالث (التمديدات)</option>
+                            <option value="3">النموذج الرابع (الإنارة)</option>
+                            <option value="4">النموذج الخامس (الحماية)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>نص السؤال:</label>
+                        <input type="text" id="q-text" placeholder="اكتب السؤال هنا...">
+                    </div>
+                    <div class="form-group">
+                        <label>الاختيارات الأربعة:</label>
+                        <input type="text" id="opt-0" placeholder="الاختيار الأول" style="margin-bottom:8px;">
+                        <input type="text" id="opt-1" placeholder="الاختيار الثاني" style="margin-bottom:8px;">
+                        <input type="text" id="opt-2" placeholder="الاختيار الثالث" style="margin-bottom:8px;">
+                        <input type="text" id="opt-3" placeholder="الاختيار الرابع">
+                    </div>
+                    <div class="form-group">
+                        <label>الإجابة الصحيحة:</label>
+                        <select id="q-correct">
+                            <option value="0">الاختيار الأول</option>
+                            <option value="1">الاختيار الثاني</option>
+                            <option value="2">الاختيار الثالث</option>
+                            <option value="3">الاختيار الرابع</option>
+                        </select>
+                    </div>
+                    <button class="exam-btn-primary" onclick="addQuestion()">حفظ السؤال</button>
+                </div>
+
+                <div class="card">
+                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 10px;">
+                        <h3 style="color: var(--emerald-dark);">أسئلة النموذج المختار (<span id="q-count">0</span>)</h3>
+                        <button onclick="exportBank()" style="background: #0284c7; color:white; border:none; padding:7px 14px; border-radius:6px; cursor:pointer; font-weight:700;">نسخ بنك الأسئلة المحدث</button>
+                    </div>
+                    <div id="admin-questions-list"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="exam-footer">
+            <p>مع تحيات مستر / فتحي بخيت محمد — بالتوفيق لجميع طلاب الصف الأول فني تركيبات كهربية</p>
+            <a href="https://wa.me/201092518174" target="_blank" class="whatsapp-badge">تواصل عبر واتساب: 01092518174</a>
+        </div>
+    </div>
+
+    <script>
+        function openExamPlatform() {
+            document.getElementById('main-portfolio-wrapper').style.display = 'none';
+            document.getElementById('exam-platform-wrapper').style.display = 'block';
+            window.scrollTo(0, 0);
+        }
+
+        function closeExamPlatform() {
+            document.getElementById('exam-platform-wrapper').style.display = 'none';
+            document.getElementById('main-portfolio-wrapper').style.display = 'block';
+            window.scrollTo(0, 0);
+        }
+
+        const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyHy17Qj-p_B5ti1bTAvZQ6V0k6kzfwGZV1BHiS16i5sh19X2tmEZYnq1IBPkTIf68m/exec";
+        const ADMIN_PASS = "1234";
+        const modelNames = [
+            "النموذج الأول: أساسيات الكهرباء وقانون أوم",
+            "النموذج الثاني: العدد وأجهزة القياس الكهربية",
+            "النموذج الثالث: التمديدات ومقاطع الأسلاك",
+            "النموذج الرابع: دوائر الإنارة ولوحات التوزيع",
+            "النموذج الخامس: الحماية والتأريض والسلامة المهنية"
+        ];
+
+        const defaultBank = [
+            [
+                { text: "وحدة قياس شدة التيار الكهربي في النظام الدولي هي:", options: ["الفولت", "الأمبير", "الأوم", "الوات"], correct: 1 },
+                { text: "الجهاز المستخدم لقياس فرق الجهد الكهربي بين نقطتين في الدائرة هو:", options: ["الأميتر", "الفولتميتر", "الأوميتر", "الواتميتر"], correct: 1 },
+                { text: "ينص قانون أوم على أن شدة التيار تتناسب طردياً مع:", options: ["المقاومة", "فرق الجهد", "طول السلك", "درجة الحرارة"], correct: 1 },
+                { text: "وحدة قياس المقاومة الكهربية هي:", options: ["الأوم", "الفاراد", "الهنري", "الكولوم"], correct: 0 },
+                { text: "تُقاس القدرة الكهربية بوحدة:", options: ["الجول", "الوات", "الفولت", "الأمبير"], correct: 1 },
+                { text: "عند توصيل مقاومتين على التوالي فإن المقاومة الكلية تساوي:", options: ["حاصل ضربهما", "مجموعهما", "نصف إحداهما", "الفرق بينهما"], correct: 1 },
+                { text: "تردد التيار الكهربي المتردد في مصر يساوي:", options: ["60 هرتز", "50 هرتز", "100 هرتز", "220 هرتز"], correct: 1 },
+                { text: "المواد التي تسمح بمرور التيار الكهربي بسهولة تُسمى:", options: ["عوازل", "موصلات", "أشباه موصلات", "مغناطيسات"], correct: 1 },
+                { text: "أفضل المعادن توصيلاً للكهرباء وأكثرها شيوعاً في التمديدات هو:", options: ["الحديد", "النحاس", "الرصاص", "الزنك"], correct: 1 },
+                { text: "عند توصيل الأحمال المنزلية في الشبكة الكهربية يتم توصيلها على:", options: ["التوالي", "التوازي", "التضاعف", "النجمة"], correct: 1 }
+            ],
+            [
+                { text: "يُوصل جهاز الأميتر في الدائرة الكهربية على:", options: ["التوازي", "التوالي", "التعامد", "التبادل"], correct: 1 },
+                { text: "يُستخدم جهاز الميجر (Megger) في قياس:", options: ["شدة التيار العالي", "مقاومة العزل الكهربي", "تردد الشبكة", "معامل القدرة"], correct: 1 },
+                { text: "أداة تُستخدم لتعرية أطراف الأسلاك الكهربية دون إتلاف الموصل:", options: ["الزرادية العادية", "قشارة الأسلاك", "المفك المصلب", "المنشار الحدادي"], correct: 1 },
+                { text: "جهاز الأفوميتر (AVO) يُستخدم لقياس:", options: ["التيار والجهد والمقاومة", "القدرة والطاقة فقط", "التردد والسعة فقط", "سرعة المحركات"], correct: 0 },
+                { text: "يُستخدم مفك الاختبار (التست) للكشف عن وجود:", options: ["التأريض", "الجهد الكهربي (الطرف الحي)", "شدة التيار", "المقاومة"], correct: 1 },
+                { text: "عند قياس مقاومة عنصر كهربي بالأوميتر يجب أن تكون الدائرة:", options: ["مفصولة عن التيار تماماً", "موصلة بالجهد الكامل", "تحت حمل كامل", "مقصورة الأطراف"], correct: 0 },
+                { text: "جهاز بنسة الأمبير (Clamp Meter) يقيس التيار اعتماداً على:", options: ["التأثير الحراري", "المجال المغناطيسي حول السلك", "التأثير الكيميائي", "الضغط الميكانيكي"], correct: 1 },
+                { text: "تُصنع مقابض عدد الكهربائيين من مواد عازلة تتحمل جهداً لا يقل عن:", options: ["110 فولت", "220 فولت", "1000 فولت", "50 فولت"], correct: 2 }
+            ],
+            [
+                { text: "مقطع السلك النحاسي القياسي المستخدم عادةً لدوائر الإنارة في المنازل هو:", options: ["1.5 مم²", "4 مم²", "6 مم²", "10 مم²"], correct: 0 },
+                { text: "مقطع السلك القياسي المستخدم لدوائر البرايز (المآخذ) العامة هو:", options: ["1 مم²", "2.5 مم²", "0.75 مم²", "16 مم²"], correct: 1 },
+                { text: "اللون القياسي المعتمد لسلك التأريض (الأرضي) في التمديدات الحديثة هو:", options: ["الأحمر", "الأزرق", "الأصفر المخطط بالأخضر", "الأسود"], correct: 2 },
+                { text: "المواسير البلاستيكية المرنة المستخدمة داخل الخرسانة تُسمى:", options: ["مواسير فليكسبل (خراطيم)", "مواسير صلبة", "مجاري كابلات", "قضبان توزيع"], correct: 0 },
+                { text: "تُستخدم علب التجميع (البواطات) في التمديدات لغرض:", options: ["تثبيت المصابيح", "تجميع وتفريع الأسلاك وربطها", "تركيب العدادات", "حماية المحولات"], correct: 1 },
+                { text: "زيادة طول السلك الكهربي مع ثبات مساحته تؤدي إلى:", options: ["نقص مقاومته", "زيادة مقاومته", "ثبات مقاومته", "انعدام جهده"], correct: 1 },
+                { text: "المادة العازلة الأكثر استخداماً لتغليف أسلاك التمديدات المنزلية هي:", options: ["المطاط الصلب", "البولي فينيل كلوريد (PVC)", "الورق المشبع", "الزجاج"], correct: 1 },
+                { text: "مقطع السلك المناسب لتغذية سخان مياه كهربي أو تكييف هو:", options: ["1.5 مم²", "4 مم² أو 6 مم²", "0.5 مم²", "1 مم²"], correct: 1 }
+            ],
+            [
+                { text: "المفتاح المستخدم للتحكم في إضاءة مصباح واحد من مكانين مختلفين هو:", options: ["مفتاح طرف سلم (ديفياتير)", "مفتاح مفرد", "مفتاح مزدوج", "مفتاح وسط سلم"], correct: 0 },
+                { text: "للتحكم في إضاءة مصباح من ثلاثة أماكن مختلفة نستخدم مفتاحي طرف سلم مع:", options: ["مفتاح وسط سلم", "مفتاح مفرد", "قاطع رئيسي", "مفتاح جرس"], correct: 0 },
+                { text: "يُوصل مفتاح الإنارة دائماً على:", options: ["الخط الحي (الحار / الفازة)", "الخط المتعادل (البارد)", "سلك التأريض", "بين الفازة والأرضي"], correct: 0 },
+                { text: "تُركب لوحة التوزيع الفرعية داخل الشقة في مكان:", options: ["مرتفع وسهل الوصول إليه قرب المدخل", "داخل الحمام", "تحت الأرض", "خلف الأثاث الثقيل"], correct: 0 },
+                { text: "عند توصيل طرف القلاووظ الخارجي لقاعدة المصباح (الدواية) يُوصل بـ:", options: ["الخط المتعادل (البارد) للأمان", "الخط الحي (الحار)", "سلك الأرضي", "أي طرف عشوائياً"], correct: 0 },
+                { text: "يعمل المصباح الفلورسنت (النيون) عن طريق:", options: ["توهج فتيلة تنجستين", "التفريغ الغازي وتألق المادة الفلورية", "المقاومة الحرارية", "الحث الكهرومغناطيسي المباشر"], correct: 1 },
+                { text: "وظيفة البادئ (الستارتر) في دائرة المصباح الفلورسنت التقليدية هي:", options: ["تخفيض الجهد", "تسخين الفتيلتين وتوليد نبضة جهد لبدء التفريغ", "تثبيت التيار", "تحسين معامل القدرة"], correct: 1 },
+                { text: "تتميز مصابيح الليد (LED) عن المصابيح المتوهجة بـ:", options: ["استهلاك طاقة أقل وعمر أطول", "حرارة عالية جداً", "استهلاك تيار أكبر", "قصر عمرها الافتراضي"], correct: 0 }
+            ],
+            [
+                { text: "وظيفة القاطع الأوتوماتيكي (MCB) في لوحة التوزيع هي الحماية من:", options: ["زيادة الحمل والقصر الكهربي", "انخفاض الجهد فقط", "انقطاع التيار", "تغير التردد"], correct: 0 },
+                { text: "الجهاز الذي يحمي الإنسان من الصعق الكهربي عند لمس جسم معدني مكهرب هو:", options: ["قاطع التسرب الأرضي (ELCB / RCD)", "الفيوز الزجاجي", "الأميتر", "المفتاح المفرد"], correct: 0 },
+                { text: "الهدف الأساسي من نظام التأريض (Earthing) في المنشآت الكهربية هو:", options: ["توفير استهلاك الكهرباء", "حماية الأفراد والمعدات من تيارات التسرب", "زيادة جهد الشبكة", "تشغيل المصابيح"], correct: 1 },
+                { text: "عند حدوث حريق ناتج عن ماس كهربي يُستخدم لإطفائه طفاية:", options: ["الماء المضغوط", "ثاني أكسيد الكربون (CO2) أو البودرة الجافة", "الرغوة المائية", "الزيت"], correct: 1 },
+                { text: "أول إجراء يجب اتخاذه عند مشاهدة شخص يتعرض لصعقة كهربية هو:", options: ["لمسه وسحبه باليد فوراً", "فصل مصدر التيار الكهربي أو إبعاده بعازل جاف", "سكب الماء عليه", "تركه دون تدخل"], correct: 1 },
+                { text: "قيمة القاطع الفرعي المناسب لحماية دائرة إنارة مقطع سلكها 1.5 مم² هي:", options: ["10 أمبير", "32 أمبير", "63 أمبير", "100 أمبير"], correct: 0 },
+                { text: "قيمة القاطع الفرعي المناسب لحماية دائرة برايز مقطع سلكها 2.5 مم² هي:", options: ["6 أمبير", "16 أمبير", "40 أمبير", "63 أمبير"], correct: 1 },
+                { text: "من قواعد السلامة المهنية عند العمل في اللوحات الكهربية:", options: ["فصل التيار ووضع لافتة تحذير وارتداء معدات الوقاية", "العمل بيدين مبللتين", "استخدام عدد غير معزولة", "إلغاء القواطع"], correct: 0 }
+            ]
+        ];
+
+        let questionBank = JSON.parse(localStorage.getItem('fathy_elec_bank_v1')) || defaultBank;
+        let currentModel = 0;
+        let timerInterval;
+        let timeLeft = 30 * 60;
+        let isSubmitted = false;
+
+        function saveBank() {
+            localStorage.setItem('fathy_elec_bank_v1', JSON.stringify(questionBank));
+        }
+
+        function switchTab(tab) {
+            if (tab === 'admin') {
+                const pass = prompt("أدخل كلمة مرور المعلم للدخول إلى إدارة الأسئلة:");
+                if (pass !== ADMIN_PASS) {
+                    alert("كلمة المرور غير صحيحة!");
+                    return;
+                }
+                document.getElementById('student-section').classList.add('hidden');
+                document.getElementById('models-bar').classList.add('hidden');
+                document.getElementById('admin-section').classList.remove('hidden');
+                document.getElementById('btn-admin').classList.add('active');
+                document.getElementById('btn-student').classList.remove('active');
+                renderAdminList();
+            } else {
+                document.getElementById('admin-section').classList.add('hidden');
+                document.getElementById('student-section').classList.remove('hidden');
+                document.getElementById('models-bar').classList.remove('hidden');
+                document.getElementById('btn-student').classList.add('active');
+                document.getElementById('btn-admin').classList.remove('active');
+                selectModel(currentModel);
+            }
+        }
+
+        function selectModel(index) {
+            currentModel = index;
+            isSubmitted = false;
+            document.querySelectorAll('.model-btn').forEach((btn, idx) => {
+                btn.classList.toggle('active', idx === index);
+            });
+            document.getElementById('current-model-title').textContent = modelNames[index];
+            document.getElementById('result-box').style.display = 'none';
+            document.getElementById('submit-btn').style.display = 'block';
+            renderQuiz();
+            startTimer();
+        }
+
+        function renderQuiz() {
+            const container = document.getElementById('quiz-container');
+            const questions = questionBank[currentModel] || [];
+            if (questions.length === 0) {
+                container.innerHTML = '<p style="text-align:center; color:#64748b;">لا توجد أسئلة في هذا النموذج حالياً.</p>';
+                return;
+            }
+            container.innerHTML = questions.map((q, qIdx) => `
+                <div class="question-block" id="q-block-${qIdx}">
+                    <div class="question-title">${qIdx + 1}. ${q.text}</div>
+                    ${q.options.map((opt, oIdx) => `
+                        <label class="option-label" id="opt-label-${qIdx}-${oIdx}">
+                            <input type="radio" name="q-${qIdx}" value="${oIdx}">
+                            <span>${opt}</span>
+                        </label>
+                    `).join('')}
+                </div>
+            `).join('');
+        }
+
+        function startTimer() {
+            clearInterval(timerInterval);
+            timeLeft = 30 * 60;
+            updateTimerDisplay();
+            timerInterval = setInterval(() => {
+                if (isSubmitted) {
+                    clearInterval(timerInterval);
+                    return;
+                }
+                timeLeft--;
+                updateTimerDisplay();
+                if (timeLeft <= 0) {
+                    clearInterval(timerInterval);
+                    submitQuiz(true);
+                }
+            }, 1000);
+        }
+
+        function updateTimerDisplay() {
+            const mins = Math.floor(timeLeft / 60).toString().padStart(2, '0');
+            const secs = (timeLeft % 60).toString().padStart(2, '0');
+            document.getElementById('timer').textContent = `الوقت المتبقي: ${mins}:${secs}`;
+        }
+
+        function submitQuiz(autoSubmit = false) {
+            const studentName = document.getElementById('student-name').value.trim();
+            if (!studentName && !autoSubmit) {
+                alert("من فضلك اكتب اسمك ثلاثياً أولاً لتسجيل الدرجة!");
+                document.getElementById('student-name').focus();
+                return;
+            }
+            const finalName = studentName || "طالب (انتهى الوقت)";
+            const questions = questionBank[currentModel] || [];
+            let score = 0;
+
+            questions.forEach((q, qIdx) => {
+                const selected = document.querySelector(`input[name="q-${qIdx}"]:checked`);
+                const correctIdx = q.correct;
+                document.getElementById(`opt-label-${qIdx}-${correctIdx}`).classList.add('correct');
+
+                if (selected) {
+                    const ans = parseInt(selected.value);
+                    if (ans === correctIdx) {
+                        score++;
+                    } else {
+                        document.getElementById(`opt-label-${qIdx}-${ans}`).classList.add('wrong');
+                    }
+                }
+                document.querySelectorAll(`input[name="q-${qIdx}"]`).forEach(inp => inp.disabled = true);
+            });
+
+            isSubmitted = true;
+            clearInterval(timerInterval);
+            document.getElementById('submit-btn').style.display = 'none';
+
+            const total = questions.length;
+            const percent = total > 0 ? Math.round((score / total) * 100) : 0;
+
+            document.getElementById('score-title').textContent = `أحسنت يا ${finalName}!`;
+            document.getElementById('score-details').textContent = `درجتك: ${score} من ${total} (${percent}%)`;
+
+            const msg = encodeURIComponent(`السلام عليكم مهندس فتحي، أنا الطالب: ${finalName}
+أنهيت اختبار: ${modelNames[currentModel]}
+الدرجة: ${score} من ${total} (${percent}%)`);
+            document.getElementById('wa-share-btn').href = `https://wa.me/201092518174?text=${msg}`;
+
+            const resultBox = document.getElementById('result-box');
+            resultBox.style.display = 'block';
+            resultBox.scrollIntoView({ behavior: 'smooth' });
+
+            fetch(GOOGLE_SCRIPT_URL, {
+                method: 'POST',
+                mode: 'no-cors',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    name: finalName,
+                    model: modelNames[currentModel],
+                    score: `${score}/${total}`,
+                    percent: `${percent}%`
+                })
+            }).then(() => {
+                document.getElementById('sync-status').textContent = "تم تسجيل درجتك بنجاح في كشف درجات المهندس فتحي بخيت ✔";
+            }).catch(() => {
+                document.getElementById('sync-status').textContent = "تم حفظ النتيجة محلياً — يمكنك إرسالها عبر واتساب بالأسفل.";
+            });
+        }
+
+        function resetCurrentModel() {
+            selectModel(currentModel);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function renderAdminList() {
+            const mIdx = parseInt(document.getElementById('admin-model-select').value);
+            const list = questionBank[mIdx] || [];
+            document.getElementById('q-count').textContent = list.length;
+            const container = document.getElementById('admin-questions-list');
+            container.innerHTML = list.map((q, idx) => `
+                <div class="admin-q-item">
+                    <div>
+                        <strong>${idx + 1}. ${q.text}</strong>
+                        <div style="font-size:0.85rem; color:#047857;">الإجابة الصحيحة: ${q.options[q.correct]}</div>
+                    </div>
+                    <button class="btn-del" onclick="deleteQuestion(${mIdx}, ${idx})">حذف</button>
+                </div>
+            `).join('');
+        }
+
+        function addQuestion() {
+            const mIdx = parseInt(document.getElementById('admin-model-select').value);
+            const text = document.getElementById('q-text').value.trim();
+            const options = [
+                document.getElementById('opt-0').value.trim(),
+                document.getElementById('opt-1').value.trim(),
+                document.getElementById('opt-2').value.trim(),
+                document.getElementById('opt-3').value.trim()
+            ];
+            const correct = parseInt(document.getElementById('q-correct').value);
+
+            if (!text || options.some(o => !o)) {
+                alert("يرجى ملء نص السؤال وجميع الاختيارات الأربعة!");
+                return;
+            }
+
+            questionBank[mIdx].push({ text, options, correct });
+            saveBank();
+            document.getElementById('q-text').value = '';
+            options.forEach((_, i) => document.getElementById(`opt-${i}`).value = '');
+            renderAdminList();
+            alert("تم حفظ السؤال بنجاح!");
+        }
+
+        function deleteQuestion(mIdx, qIdx) {
+            if (confirm("هل أنت متأكد من حذف هذا السؤال؟")) {
+                questionBank[mIdx].splice(qIdx, 1);
+                saveBank();
+                renderAdminList();
+            }
+        }
+
+        function exportBank() {
+            const dataStr = JSON.stringify(questionBank);
+            navigator.clipboard.writeText(dataStr).then(() => {
+                alert("تم نسخ بنك الأسئلة المحدث إلى الحافظة!");
+            });
+        }
+
+        selectModel(0);
+    </script>
+</body>
+</html>
